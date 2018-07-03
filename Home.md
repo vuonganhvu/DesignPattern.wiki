@@ -1,1 +1,1 @@
-Welcome to the DesignPattern wiki!
+Giới thiệu về design pattern
